@@ -75,6 +75,33 @@ body {
     cursor: pointer;
 }
 
+.screen {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 50px;
+    box-sizing: border-box;
+}
+.card {
+    background-color: #013220;
+    width: 50%;
+    padding: 24px;
+    box-sizing: border-box;
+    border-radius: 6px;
+    text-align: center;
+    height: 1000px;
+}
+
+.heading {
+    background-color: #5C4033;
+    width: 50%;
+    padding: 24px;
+    box-sizing: border-box;
+    border-radius: 6px;
+    text-align: left;
+}
+
 a {
     cursor: inherit;
 }
