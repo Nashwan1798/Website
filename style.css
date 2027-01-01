@@ -4,6 +4,11 @@ body {
     font-family: monospace;
 }
 
+body.custom {
+    background: linear-gradient(to bottom, rgba(255,255,255,0.15) 0%, rgba(0,0,0,0.15) 100%), radial-gradient(at top center, rgba(255,255,255,0.40) 0%, rgba(0,0,0,0.40) 120%) #989898;
+    background-blend-mode: multiply,multiply;
+}
+
 .heading {
     display: flex;
     flex-direction: column;
@@ -17,6 +22,7 @@ body {
 .hobbies {
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
     gap: 50px;
     margin-top: 50px;
 }
@@ -64,6 +70,24 @@ body {
     height: 500px;
 }
 
+.pictures {
+    height: 350px;
+    margin-top: 10px;
+    border-radius: 12px;
+}
+
+.picturesv {
+    height: 325px;
+    width: 375px;
+    margin-top: 10px;
+}
+
+.picturesr {
+    height: 350px;
+    margin-top: 10px;
+    border-radius: 60px;
+}
+
 .hobby {
     width: 40%;
     display: flex;
@@ -93,13 +117,80 @@ body {
     height: 1000px;
 }
 
-.heading {
+.heading1 {
     background-color: #5C4033;
     width: 50%;
     padding: 24px;
     box-sizing: border-box;
     border-radius: 6px;
     text-align: left;
+}
+
+.bigval {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(12, 24, 36);
+    border-radius: 12px;
+    padding: 5px;
+    margin: 6px; 
+    height: 350px;
+    width: 400px;
+}
+
+
+.val {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 470px;
+    height: 500px;
+background-image: linear-gradient(to top, #9890e3 0%, #b1f4cf 100%);
+    border-radius: 12px;
+}
+
+.mine {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: cetner;
+    width: 470px;
+    height: 500px;
+background-image: linear-gradient(to top, #9890e3 0%, #b1f4cf 100%);
+    border-radius: 12px;
+}
+
+.pawn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 470px;
+    height: 500px;
+  background-image: linear-gradient(to top, #9890e3 0%, #b1f4cf 100%);
+    border-radius: 12px;
+}
+
+.texting {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 450px;
+    background-image: linear-gradient(to top, #30cfd0 0%, #330867 100%);
+    border-radius: 12px;
+}
+
+.textingp {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 450px;
+    background-image: linear-gradient(to top, #30cfd0 0%, #330867 100%);
+    border-radius: 12px;
+    margin: 7px;
 }
 
 a {
