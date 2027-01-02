@@ -9,6 +9,13 @@ body.custom {
     background-blend-mode: multiply,multiply;
 }
 
+.pc {
+    position: relative;
+    width: fit-content;
+    margin: 16px auto;
+    height: 100px;
+}
+
 .heading {
     display: flex;
     flex-direction: column;
@@ -191,6 +198,78 @@ background-image: linear-gradient(to top, #9890e3 0%, #b1f4cf 100%);
     background-image: linear-gradient(to top, #30cfd0 0%, #330867 100%);
     border-radius: 12px;
     margin: 7px;
+}
+
+.cpuinserts {
+    position: absolute;
+    top: 29%;
+    left: 50.75%;
+    transform: translate(-50%, -50%);
+    width: 82px;
+}
+
+.cpuinsertss {
+    position: absolute;
+    top: 29%;
+    left: 50.75%;
+    transform: translate(-50%, -50%);
+    width: 67px;
+}
+
+.cpuinsertsss {
+    position: absolute;
+    top: 25.6%;
+    left: 47.3%;
+    transform: translate(-50%, -50%);
+    width: 50px;
+}
+
+.cpuinsertssss {
+    position: absolute;
+    top: 25.6%;
+    left: 47.3%;
+    transform: translate(-50%, -50%);
+    width: 65px;
+}
+
+.raminsertss {
+    position: absolute;
+    top: 29%;
+    left: 54.5%;
+    transform: translate(-50%, -50%);
+    width: 470px;
+}
+
+.raminserts {
+    position: absolute;
+    top: 29%;
+    left: 55.2%;
+    transform: translate(-50%, -50%);
+    width: 53.9px;
+}
+
+.motherboardinsert {
+    position: absolute;
+    top: 31%;
+    left: 46.8%;
+    transform: translate(-50%, -50%);
+    width: 234px;
+}
+
+.gpuinsert {
+    position: absolute;
+    top: 35%;
+    left: 46.8%;
+    transform: translate(-50%, -50%);
+    width: 234px;
+}
+
+.gpuinserts {
+    position: absolute;
+    top: 35%;
+    left: 46%;
+    transform: translate(-50%, -50%);
+    width: 135px;
 }
 
 a {
